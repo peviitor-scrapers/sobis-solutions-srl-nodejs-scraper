@@ -10,11 +10,11 @@
 | Location | JUD. SIBIU, SAT ARPAŞU DE SUS COM. ARPAŞU DE JOS,  , NR.505 |
 | Website | [https://www.sobis.ro](https://www.sobis.ro) |
 | Careers | [https://www.sobis.ro](https://www.sobis.ro) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
 ## Current Job Listings (11)
 
-_Generated: 2026-11-30T17:29:44.585Z_
+_Generated: 2026-12-02T00:30:03.539Z_
 
 ### LUCRATOR BUCATARIE (SPALATOR VASE MARI)
 
