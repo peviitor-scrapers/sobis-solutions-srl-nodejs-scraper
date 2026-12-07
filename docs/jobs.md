@@ -10,11 +10,29 @@
 | Location | JUD. SIBIU, SAT ARPAŞU DE SUS COM. ARPAŞU DE JOS,  , NR.505 |
 | Website | [https://www.sobis.ro](https://www.sobis.ro) |
 | Careers | [https://www.sobis.ro](https://www.sobis.ro) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
-## Current Job Listings (10)
+## Current Job Listings (13)
 
-_Generated: 2026-12-06T14:44:20.864Z_
+_Generated: 2026-12-07T17:37:54.648Z_
+
+### LUCRATOR COMERCIAL
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3465401](https://mediere.anofm.ro/app/module/mediere/job/3465401)
+- **Location:** România
+- **Status:** scraped
+
+### PROGRAMATOR
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3465400](https://mediere.anofm.ro/app/module/mediere/job/3465400)
+- **Location:** România
+- **Status:** scraped
+
+### INGINER DE SISTEM ÎN INFORMATICA
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3465398](https://mediere.anofm.ro/app/module/mediere/job/3465398)
+- **Location:** România
+- **Status:** scraped
 
 ### LUCRATOR BUCATARIE (SPALATOR VASE MARI)
 
