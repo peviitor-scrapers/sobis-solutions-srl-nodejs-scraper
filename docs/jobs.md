@@ -10,11 +10,17 @@
 | Location | JUD. SIBIU, SAT ARPAŞU DE SUS COM. ARPAŞU DE JOS,  , NR.505 |
 | Website | [https://www.sobis.ro](https://www.sobis.ro) |
 | Careers | [https://www.sobis.ro](https://www.sobis.ro) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (13)
+## Current Job Listings (14)
 
-_Generated: 2026-12-07T17:37:54.648Z_
+_Generated: 2026-12-08T17:15:13.344Z_
+
+### MUNCITOR PISCICOL
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3466337](https://mediere.anofm.ro/app/module/mediere/job/3466337)
+- **Location:** România
+- **Status:** scraped
 
 ### LUCRATOR COMERCIAL
 
