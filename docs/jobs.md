@@ -10,11 +10,17 @@
 | Location | JUD. SIBIU, SAT ARPAŞU DE SUS COM. ARPAŞU DE JOS,  , NR.505 |
 | Website | [https://www.sobis.ro](https://www.sobis.ro) |
 | Careers | [https://www.sobis.ro](https://www.sobis.ro) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
-## Current Job Listings (14)
+## Current Job Listings (15)
 
-_Generated: 2026-12-23T12:45:01.512Z_
+_Generated: 2026-12-24T12:51:19.188Z_
+
+### INGINER DE SISTEM ÎN INFORMATICA
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3476787](https://mediere.anofm.ro/app/module/mediere/job/3476787)
+- **Location:** România
+- **Status:** scraped
 
 ### MUNCITOR PISCICOL
 
