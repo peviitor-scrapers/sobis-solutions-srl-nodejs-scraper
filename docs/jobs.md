@@ -10,11 +10,11 @@
 | Location | JUD. SIBIU, SAT ARPAŞU DE SUS COM. ARPAŞU DE JOS,  , NR.505 |
 | Website | [https://www.sobis.ro](https://www.sobis.ro) |
 | Careers | [https://www.sobis.ro](https://www.sobis.ro) |
-| Last Scraped | 2026-12-24 |
+| Last Scraped | 2026-12-25 |
 
 ## Current Job Listings (15)
 
-_Generated: 2026-12-24T12:51:19.188Z_
+_Generated: 2026-12-25T12:41:54.562Z_
 
 ### INGINER DE SISTEM ÎN INFORMATICA
 
