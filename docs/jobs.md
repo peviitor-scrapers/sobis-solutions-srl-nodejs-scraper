@@ -10,11 +10,17 @@
 | Location | JUD. SIBIU, SAT ARPAŞU DE SUS COM. ARPAŞU DE JOS,  , NR.505 |
 | Website | [https://www.sobis.ro](https://www.sobis.ro) |
 | Careers | [https://www.sobis.ro](https://www.sobis.ro) |
-| Last Scraped | 2026-12-28 |
+| Last Scraped | 2026-12-29 |
 
-## Current Job Listings (15)
+## Current Job Listings (16)
 
-_Generated: 2026-12-28T14:54:06.973Z_
+_Generated: 2026-12-29T14:01:33.044Z_
+
+### LUCRATOR LA PRELUCRAREA PESTELUI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3478430](https://mediere.anofm.ro/app/module/mediere/job/3478430)
+- **Location:** România
+- **Status:** scraped
 
 ### INGINER DE SISTEM ÎN INFORMATICA
 
