@@ -10,11 +10,11 @@
 | Location | JUD. SIBIU, SAT ARPAŞU DE SUS COM. ARPAŞU DE JOS,  , NR.505 |
 | Website | [https://www.sobis.ro](https://www.sobis.ro) |
 | Careers | [https://www.sobis.ro](https://www.sobis.ro) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (16)
 
-_Generated: 2026-12-30T13:14:04.837Z_
+_Generated: 2026-12-31T13:31:37.887Z_
 
 ### LUCRATOR LA PRELUCRAREA PESTELUI
 
